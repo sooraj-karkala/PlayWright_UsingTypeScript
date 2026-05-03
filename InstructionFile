@@ -22,5 +22,6 @@ Commands:
 
   npx playwright codegen : =     Auto generate tests with Codegen.
 
+  npx playwright show-report  : = Shows report
 
   - .\playwright.config.ts - Playwright Test configuration
